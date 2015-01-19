@@ -1,0 +1,6 @@
+### Reference Links
+
+**The following links are believe (possibly proved!) to contain useful information towards developing the interfaces between the android phone and the microcontroller of the robot**
+
+1. [Cognitive Robotics](http://www.socsci.uci.edu/~jkrichma/ABR/) -  Good overview of using android phones for robotics
+2. [Lets Make Robots](http://letsmakerobots.com/taxonomy/term/7469) - List of projects using android and robotics
