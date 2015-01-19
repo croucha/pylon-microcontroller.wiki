@@ -2,4 +2,4 @@
 
 ## Table of Contents
 
-1. [Reference Links](/Reference-Links)
+1. [Reference Links](./Reference-Links)
