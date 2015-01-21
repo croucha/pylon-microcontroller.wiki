@@ -3,4 +3,4 @@
 ## Table of Contents
 
 1. [Reference Links](./Reference-Links)
-2. [Version 1](./Version 1)
+2. [Hardware Ver1](./Version 1)
